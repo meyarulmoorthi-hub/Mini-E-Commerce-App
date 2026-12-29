@@ -1,0 +1,22 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment & secrets (none used by this project, kept for safety)
+.env
+.env.*
+*.pem
+*.key
+
+# Logs & temporary files
+*.log
+tmp/
+temp/
